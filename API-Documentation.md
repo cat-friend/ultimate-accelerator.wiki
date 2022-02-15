@@ -4,42 +4,37 @@
 
 This web app uses the following API routes to dynamically update the page.
 
-### Decks
-* An authenticated user may create a new deck and view all decks that they have created without causing a refresh/redirect.
-    * `GET /api/decks`
-    * `POST /api/decks`
+### Challenges
+* An authenticated user may create a new challenge and view all challenges that they have created without causing a refresh/redirect.
+    * `GET /api/challenges`
+    * `POST /api/challenges`
 
-* An authenticated user may view, edit, and delete a specific deck that they have created by changing its title or description.
-    * `GET /api/decks/:deckId`
-    * `PUT /api/decks/:deckId`
-    * `DELETE /api/decks/:deckId`
+* An authenticated user may view, edit, and delete a specific challenge that they have created by changing its title or description.
+    * `GET /api/challenges/:challengeId`
+    * `PUT /api/challenges/:challengeId`
+    * `DELETE /api/challenges/:challengeId`
 
-### Cards
-* An authenticated user may create a new card in a deck that they have created. They can also view, edit, and delete a specific card that they have created without causing a refresh/redirect.
-    * `GET /api/cards/:cardId`
-    * `POST /api/cards/:cardId`
-    * `PUT /api/cards/:cardId`
-    * `DELETE /api/cards/:cardId`
+### Clans
+* Users can view all clans. They can also create at most one (1) new clan.
+    * `GET /api/clans`
+    * `POST /api/clans`
 
-### Tags
-* An authenticated user may view all decks that have a specific tag.
-    * `GET /api/tags/:tagId`
+* An authenticated user may create at most one (1) new clan. They can also view a specific clan.  They may edit or delete a clan if they are the clan administrator.
+    * `GET /api/clans/:clanId`
+    * `PUT /api/clans/:clanId`
+    * `DELETE /api/clans/:clanId`
 
-* When viewing a specific deck, an authenticated user may view all tags associated with that specific deck.
-    * `GET /api/decks/:deckId/tags`
+### Comments
+* An authenticated user can view all messages on a clan's page.
+    * `GET /api/clans/:clanId/comments`
 
-* An authenticated user may create new tags on a deck that they have created. They can also delete tags on decks that they have created without causing a refresh/redirect.
-    * `POST /api/tags/`
-    * `DELETE /api/tags/:tagId`
-
-### `Study List`
-* An authenticated user may view, add, or remove decks to their `Study List` without causing a refresh or redirect.
-    * `GET /api/user-study-decks/:userId`
-    * `POST /api/user-study-decks/:userId`
-    * `DELETE /api/user-study-decks/:userId`
+* An authenticated user can post messages on the clan's page that they are a member of and edit and/or delete a comment that they have posted.
+    * `GET /api/clans/:clanId/comments`
+    * `PUT /api/comments/:commentId`
+    * `DELETE /api/commments/:commentId`
 
 ### User Profile Page
-* An authenticated user may view and edit their biography on their profile page without causing a refresh/redirect.
+* An authenticated user may view and edit their  profile page without causing a refresh/redirect.
     * `GET /api/:userId`
     * `PUT /api/:userId`
 
