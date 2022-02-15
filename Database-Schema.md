@@ -1,7 +1,7 @@
 # Database Schema for Optimize Apex
-db.diagram link:  https://dbdiagram.io/d/620a867585022f4ee5903aa6
+![Optimize-Apex-DB](https://raw.githubusercontent.com/cat-friend/optimize-apex/main/documentation/dbschema.png)
 
-![Optimize-Apex-DB](https://https://raw.githubusercontent.com/cat-friend/optimize-apex/main/documentation/dbschema.png)
+db.diagram link:  https://dbdiagram.io/d/620a867585022f4ee5903aa6
 
 ## users
 |column name| data type| detail |
