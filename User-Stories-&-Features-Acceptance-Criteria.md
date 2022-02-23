@@ -5,7 +5,7 @@
 ### Sign Up
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/` page, I can see a `Sign Up` form. The signup modal will contain a form:
+  * When I'm on the `/` page, I can see a `Sign Up` form:
     * I would like to be able to enter my email, username, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
