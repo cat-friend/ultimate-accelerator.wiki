@@ -1,4 +1,3 @@
-# Raw Data analysis
 Battle Pass Challenges are based on play modes, playable characters (legends), or weapons and challenge types.
 ### Play modes
 Apex Legends has three play modes:
