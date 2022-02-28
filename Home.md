@@ -1,1 +1,1 @@
-Welcome to the optimize-apex wiki!
+WELCOME TO THE ULTIMATE ACCELERATOR WIKI
